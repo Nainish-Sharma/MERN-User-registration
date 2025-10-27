@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* simple modern background and card styles */
+body { @apply bg-gradient-to-br from-slate-900 via-indigo-900 to-purple-900 text-slate-100 min-h-screen; }
+.container { @apply max-w-4xl mx-auto p-6; }
+.c.card { @apply bg-white/10 backdrop-blur-lg rounded-2xl p-6 shadow-lg border border-white/10; }
+
+.btn { @apply px-4 py-2 rounded-lg font-medium shadow hover:shadow-lg transition; }
+a { @apply underline decoration-indigo-400/40; }
